@@ -33,6 +33,12 @@ elif [[ "$target" == "linux.*" || "$target" == "macosx.*" ]]; then
     unset -f module
     echo "Use platform configuration file: build.$target"
     source ./modulefiles/build.$target > /dev/null
+elif [[ "target" == "azure" ]]
+    module purge
+    echo "Use platform configuration file: build.$target.$compiler"
+    module use ./modulefiles
+    module load build.$target.$compiler
+    module  list
 else
     echo "Use platform configuration file: build.$target.$compiler.lua"
     module use ./modulefiles

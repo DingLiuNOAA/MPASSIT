@@ -116,6 +116,9 @@ elif [[ -d /data/prod ]] ; then
 elif [[ -d /lfs/h2 ]] ; then
    target=wcoss2
    module purge
+elif [[ -d /shared ]] ; then
+    target=azure
+    module purge
 else
     echo WARNING: UNKNOWN PLATFORM 1>&2
 fi
