@@ -1,9 +1,9 @@
 #%Module
 #
-# Loads environment for rrfs workflow on native Azure Cyclecloud
+# Loads environment to build MPASSIT on native Azure Cyclecloud
 #
 
-module use /shared/spack-stack/envs/ue-gcc9-az/modules/Core
+module use /shared/spack-stack-1.9.2/envs/ue-gcc9-az/modules/Core
 
 if {![info exists ::env(LMOD_VERSION_MAJOR)]} {
     module load stack-gcc/9.2.0
